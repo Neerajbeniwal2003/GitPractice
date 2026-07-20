@@ -1,22 +1,26 @@
-# Diary App
+# Learning Git
 
-A simple diary application built using Python.
+Git is very cool i love its process
 
-## Features
 
-- Add daily diary entries
-- View previous entries
-- Edit entries
-- Delete entries
+## Learned so far
+
+- git basics and fundamentals
+- command line git
+- three areas of git
+- All nessessory commands
+- importance of .gitignore
+- README.md format
+- many more...
 
 ## Technologies Used
 
-- Python
+- Command terminal, Termux 
 
 ## How to Run
 
 ```bash
-python diary.py
+git init
 ```
 
 ## Author
